@@ -34,6 +34,18 @@ The maintainer describes the community as primarily players, many without progra
 - The [BBSMC modpack](https://bbsmc.net/modpack/villager-dusk) has **203 project followers**, as checked on December 11, 2026. Followers are separate from downloads and are not unique-user adoption evidence.
 - The creator shares project demonstrations through [Bilibili](https://space.bilibili.com/1015730693), linked from the [project website](https://villager-dusk.github.io/). No Bilibili follower or cumulative video-view total is claimed here because those counters were not independently verified for this update. Video views and creator followers would measure audience reach, not software downloads.
 
+### Player-created videos
+
+A maintainer-selected sample of **19 public Bilibili uploads from 17 uploader accounts** provides concrete examples of community interest in the wider Villager Dusk project family. Public titles, descriptions, or tags reference the project; the checked accounts differ from the maintainer's linked account. The sample includes:
+
+- [Villager Dusk Lite — 烦村黄昏Lite版](https://www.bilibili.com/video/BV1wxKm6WEZS/) by Benjamin吴博士.
+- [Survival speedrun — 我的世界烦村黄昏 生存速通 上](https://www.bilibili.com/video/BV1PeZKBqExR/) by 郑天Sky.
+- [Multiplayer survival, episode 1 — 烦村黄昏多人生存(第一期)](https://www.bilibili.com/video/BV1ENTXzLEib/) by 有人不能吃.
+- [Weapon ability test — 测试个烦村黄昏武器能力](https://www.bilibili.com/video/BV1fwWczVEWk/) by 四影之眼GameWriter.
+- [Combat demonstration — 烦村黄昏战斗演示](https://www.bilibili.com/video/BV15y6iB8Eaq/) by MC-1212.
+
+See the [full 19-video sample and verification notes](docs/community-videos.md) for original titles, uploader links, publication dates, and metadata sources. The sample's view counters totaled **94,308 on December 11, 2026**; this is video reach, separate from software downloads and cloud saves. This non-exhaustive sample includes different project versions and modpacks, and is not a count of users of this source revision. Metadata was checked; full video playback was not reviewed.
+
 ### Maintenance and technical contributions
 
 Public maintenance evidence includes code changes authored by **villager-dusk** and separately published releases:
