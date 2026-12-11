@@ -63,8 +63,11 @@ The wider Villager Dusk project predates this GitHub source history. The maintai
 - **September 22, 2026:** [3.6.3 release announcement](https://www.bilibili.com/video/BV1UchE6VE5q/).
 - **October 7, 2026:** [3.6.4 release announcement](https://www.bilibili.com/video/BV1JSHC65E3P/).
 - **October 25, 2026:** [3.6.5 release announcement](https://www.bilibili.com/video/BV1KWH56zEch/).
+- **November 3, 2026:** [minigame-server development update](https://www.bilibili.com/video/BV1FV4G6TEzV/).
+- **November 8, 2026:** [server demonstration and player access/support instructions](https://www.bilibili.com/video/BV1hLW76bEBH/).
+- **November 22, 2026:** [3.6.7 release and mob-combat showcase — 烦村黄昏生物斗蛐蛐(2)](https://www.bilibili.com/video/BV1Ecy7zrEvB/), explicitly identified as the 3.6.7 release video in its public description.
 
-See the [development timeline and 51 individually checked public videos](docs/maintenance-history.md). These cover development logs, updates, hotfixes, tutorials, and releases through October 25, 2026; they are not 51 distinct releases. They document the wider project's development and release communication, not a claim that this source revision or its current license existed in 2024. The supplied account search shows 85 matching videos across releases, development demonstrations, tutorials, gameplay, and private entries; that is not a count of distinct releases or third-party player videos.
+See the [development timeline and 54 individually checked public videos](docs/maintenance-history.md). These cover development logs, updates, hotfixes, tutorials, and releases and server development through November 22, 2026; they are not 54 distinct releases. They document the wider project's development and release communication, not a claim that this source revision or its current license existed in 2024. The supplied account search shows 85 matching videos across releases, development demonstrations, tutorials, gameplay, and private entries; that is not a count of distinct releases or third-party player videos.
 
 Public maintenance evidence includes code changes authored by **villager-dusk** and separately published releases:
 
