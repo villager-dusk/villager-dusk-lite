@@ -48,6 +48,18 @@ See the [full 19-video sample and verification notes](docs/community-videos.md) 
 
 ### Maintenance and technical contributions
 
+The wider Villager Dusk project predates this GitHub source history. The maintainer reports development updates since **March 24, 2024**, supported by an account screenshot whose earliest entry is private. Independently accessible milestones include:
+
+- **March 26, 2024:** [early entity and weapon development log](https://www.bilibili.com/video/BV1uC411b7WS/).
+- **March 30, 2024:** [effects update and bug-fix announcement](https://www.bilibili.com/video/BV1c1421U7sA/).
+- **April 4, 2024:** [Villager Dusk 1.0 modpack release announcement](https://www.bilibili.com/video/BV1j1421S7CD/).
+- **August 16, 2024:** [2.0 modpack release announcement](https://www.bilibili.com/video/BV17Ke3eME7F/).
+- **July 26, 2025:** [3.0 release announcement](https://www.bilibili.com/video/BV1S98pzzEB9/).
+- **January 24, 2026:** [download, installation, and gameplay tutorial](https://www.bilibili.com/video/BV1sSzkB4EcV/).
+- **June 8, 2026:** [3.5.9 release announcement](https://www.bilibili.com/video/BV1DZET6HEjS/).
+
+See the [development timeline and 13 individually checked public milestones](docs/maintenance-history.md). These document the wider project's development and release communication, not a claim that this source revision or its current license existed in 2024. The supplied account search shows 85 matching videos across releases, development demonstrations, tutorials, gameplay, and private entries; that is not a count of distinct releases or third-party player videos.
+
 Public maintenance evidence includes code changes authored by **villager-dusk** and separately published releases:
 
 - **July 6, 2026:** [Forge 1.20.1 source update](https://github.com/villager-dusk/villager-dusk-lite/commit/572c50681d0da2d171c714119435e754ffd44ec0), recorded as “For minecraft 1.20.1forge”.
