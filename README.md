@@ -1,0 +1,57 @@
+# Villager Dusk Lite
+
+Minecraft combat content inspired by Annoying Villagers, with custom characters, skills, weapons, and visual effects. This repository contains the Forge **1.20.1** source tree; published downloads also include other versions.
+
+[Download the mod](https://www.curseforge.com/minecraft/mc-mods/villager-dusk-lite) · [Project website](https://villager-dusk.github.io/) · [Source license](LICENSE)
+
+## Project Impact & Community Adoption
+
+### Publicly verifiable usage
+
+The following figures were checked on **December 11, 2026**. These are platform download counters, not unique users or verified active installations. Rounded figures are retained as displayed by the source.
+
+| Scope | Public figure | Source and interpretation |
+| --- | --- | --- |
+| Villager Dusk Lite mod | **6,697 downloads** | [CurseForge project](https://www.curseforge.com/minecraft/mc-mods/villager-dusk-lite). Includes published Minecraft 1.19.2 and 1.20.1 files; this is not a count of downloads of this source revision or solely of the open-source version. |
+| Related Villager Dusk Lite modpack | **4,934 downloads** | [CurseForge modpack](https://www.curseforge.com/minecraft/modpacks/villager-dusk-lite-modpack). A separate distribution containing multiple mods; reported separately from the mod. |
+| Related Villager Dusk / 烦村黄昏 modpack | **approximately 23,000 downloads** | [BBSMC project](https://bbsmc.net/modpack/villager-dusk). The page displays “2.3万”; this is a Minecraft 1.19.2 modpack listed as All Rights Reserved / no license, not this repository's 1.20.1 source distribution. |
+| Creator's broader CurseForge portfolio | **approximately 66.8K downloads** | [PlayedMinecraftFor114514min's projects](https://www.curseforge.com/members/PlayedMinecraftFor114514min/projects). Account-level total across multiple projects and licenses; not attributable to this repository alone. |
+
+These figures are **not added together**: portfolio totals already include individual projects, and modpack and mod downloads can overlap. A reliable all-platform total and an open-source-version-only download total have not been established.
+
+### Community reach
+
+- The [BBSMC modpack](https://bbsmc.net/modpack/villager-dusk) has **203 project followers**, as checked on December 11, 2026. Followers are separate from downloads and are not unique-user adoption evidence.
+- The creator shares project demonstrations through [Bilibili](https://space.bilibili.com/1015730693), linked from the [project website](https://villager-dusk.github.io/). No Bilibili follower or cumulative video-view total is claimed here because those counters were not independently verified for this update. Video views and creator followers would measure audience reach, not software downloads.
+
+### Maintenance and technical contributions
+
+The repository history identifies **villager-dusk** as the author of the following public code changes:
+
+- **July 6, 2026:** [Forge 1.20.1 source update](https://github.com/villager-dusk/villager-dusk-lite/commit/572c50681d0da2d171c714119435e754ffd44ec0), recorded as “For minecraft 1.20.1forge”.
+- **July 22, 2026:** [NullEntity.java update](https://github.com/villager-dusk/villager-dusk-lite/commit/54728f6834602592e5e329b4d8a33587efd0e2ef), covering entity behavior and weapon-management code. This is evidence of implementation work, not a claim that every change has been validated in game.
+- **July 31, 2026:** the [CurseForge file history](https://www.curseforge.com/minecraft/mc-mods/villager-dusk-lite/files/all) lists 3.3.9 releases for Minecraft 1.19.2 and 1.20.1.
+
+The [public code history](https://github.com/villager-dusk/villager-dusk-lite/commits/main/) currently ends on July 22, 2026, before this README addition. The related [BBSMC modpack](https://bbsmc.net/modpack/villager-dusk) was updated on November 25, 2026; that is a separate distribution-maintenance signal, not evidence of a recent commit to this repository. The checked-in mod metadata says 3.3.8, so this source tree is not presented as a verified match for the published 3.3.9 binaries.
+
+For Minecraft developers, the public source provides concrete examples of custom combat entities, weapon behavior, and visual-effect integration. The usage evidence above describes community interest in the project family; it does not establish dependency adoption by other open-source projects.
+
+### Proposed open-source maintenance priorities
+
+The following priorities describe future work, not completed features or a promised release schedule:
+
+1. Document the development environment, required dependencies, and the relationship between source revisions and published files.
+2. Review the existing license labels and third-party asset notices with the relevant rights holders, then document their scope consistently without assuming permission to relicense assets.
+3. Turn reproducible community reports into tracked issues and regression checks for entity behavior, compatibility, and visual-effect performance.
+4. Use Codex assistance for code review, test preparation, issue triage, and release documentation, with maintainer review and in-game validation before claiming fixes.
+
+## Source, releases, and licensing
+
+- The repository's existing [LICENSE](LICENSE) contains **GNU Affero General Public License, version 3**. It is preserved unchanged.
+- The [CurseForge license notice](https://www.curseforge.com/minecraft/mc-mods/villager-dusk-lite/license) states that the **1.19.2 version is ARR** and the **1.20.1 version is GNU**. The general project label is “Custom License”.
+- Existing [mod metadata](src/main/resources/META-INF/mods.toml) says “Custom License”, while [gradle.properties](gradle.properties) contains an “All Rights Reserved” template value. These differing labels are disclosed rather than silently replaced by this documentation update. This README grants no additional permissions over third-party content or separately distributed versions.
+- See [build.gradle](build.gradle) for the checked-in Forge 1.20.1 / Java 17 setup. A clean build and equivalence to release binaries have not been verified by this README update.
+
+## Feedback and contributions
+
+Please use [GitHub Issues](https://github.com/villager-dusk/villager-dusk-lite/issues) for reproducible source-related reports. Include the Minecraft and Forge versions, the exact mod version, reproduction steps, and relevant logs. Describe proposed changes before a large contribution, and preserve existing license and attribution notices.
