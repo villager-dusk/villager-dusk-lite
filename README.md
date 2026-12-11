@@ -36,7 +36,7 @@ The maintainer describes the community as primarily players, many without progra
 
 ### Player-created videos
 
-A maintainer-selected sample of **19 public Bilibili uploads from 17 uploader accounts** provides concrete examples of community interest in the wider Villager Dusk project family. Public titles, descriptions, or tags reference the project; the checked accounts differ from the maintainer's linked account. The sample includes:
+The maintainer casually selected **19 public Bilibili uploads from 17 uploader accounts** as a small, non-exhaustive subset of player videos about the wider Villager Dusk project family. The maintainer reports that many more community videos exist beyond the links listed here. No total number of community videos is estimated from this subset. Public titles, descriptions, or tags reference the project; the checked accounts differ from the maintainer's linked account. Examples from the supplied links include:
 
 - [Villager Dusk Lite — 烦村黄昏Lite版](https://www.bilibili.com/video/BV1wxKm6WEZS/) by Benjamin吴博士.
 - [Survival speedrun — 我的世界烦村黄昏 生存速通 上](https://www.bilibili.com/video/BV1PeZKBqExR/) by 郑天Sky.
