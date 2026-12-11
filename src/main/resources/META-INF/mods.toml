@@ -1,6 +1,6 @@
 modLoader="javafml"
 loaderVersion="[47,)"
-license="Custom License"
+license="AGPL-3.0-only"
 
 [[mods]]
 logoFile = "logo.png"
@@ -38,4 +38,3 @@ authors="wyz"
     versionRange="[19,)"
     ordering="NONE"
     side="BOTH"
-

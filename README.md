@@ -29,6 +29,8 @@ The maintainer also supplied a list of 100 modpack share links generated on Dece
 
 ### Community reach
 
+The maintainer describes the community as primarily players, many without programming experience, with little participation through GitHub Stars or Issues. Those GitHub signals therefore provide only a partial view of the audience; distribution counters are reported above with their scope and limitations. Future maintenance evidence can include dated community reports, release notes, and verified fixes, without treating the absence of GitHub activity as evidence of satisfaction or reliability.
+
 - The [BBSMC modpack](https://bbsmc.net/modpack/villager-dusk) has **203 project followers**, as checked on December 11, 2026. Followers are separate from downloads and are not unique-user adoption evidence.
 - The creator shares project demonstrations through [Bilibili](https://space.bilibili.com/1015730693), linked from the [project website](https://villager-dusk.github.io/). No Bilibili follower or cumulative video-view total is claimed here because those counters were not independently verified for this update. Video views and creator followers would measure audience reach, not software downloads.
 
@@ -49,15 +51,15 @@ For Minecraft developers, the public source provides concrete examples of custom
 The following priorities describe future work, not completed features or a promised release schedule:
 
 1. Document the development environment, required dependencies, and the relationship between source revisions and published files.
-2. Review the existing license labels and third-party asset notices with the relevant rights holders, then document their scope consistently without assuming permission to relicense assets.
+2. Document third-party asset notices and their scope with the relevant rights holders; preserve their original licenses when maintaining the AGPL-3.0 project.
 3. Turn reproducible community reports into tracked issues and regression checks for entity behavior, compatibility, and visual-effect performance.
 4. Use Codex assistance for code review, test preparation, issue triage, and release documentation, with maintainer review and in-game validation before claiming fixes.
 
 ## Source, releases, and licensing
 
-- The repository's existing [LICENSE](LICENSE) contains **GNU Affero General Public License, version 3**. It is preserved unchanged.
+- This repository uses **GNU Affero General Public License, version 3 (AGPL-3.0-only)**. The existing [LICENSE](LICENSE) text is preserved unchanged, and the [mod metadata](src/main/resources/META-INF/mods.toml) and [Gradle license property](gradle.properties) use the same identifier. Third-party components and assets retain their original licenses; this project-level statement does not relicense them.
 - The [CurseForge license notice](https://www.curseforge.com/minecraft/mc-mods/villager-dusk-lite/license) states that the **1.19.2 version is ARR** and the **1.20.1 version is GNU**. The general project label is “Custom License”.
-- Existing [mod metadata](src/main/resources/META-INF/mods.toml) says “Custom License”, while [gradle.properties](gradle.properties) contains an “All Rights Reserved” template value. These differing labels are disclosed rather than silently replaced by this documentation update. This README grants no additional permissions over third-party content or separately distributed versions.
+- This update aligns the current repository's license labels with its existing license. It does not change license notices on external platforms or the terms of separately distributed historical versions and modpacks.
 - See [build.gradle](build.gradle) for the checked-in Forge 1.20.1 / Java 17 setup. A clean build and equivalence to release binaries have not been verified by this README update.
 
 ## Feedback and contributions
