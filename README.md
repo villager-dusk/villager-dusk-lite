@@ -19,6 +19,14 @@ The following figures were checked on **December 11, 2026**. These are platform 
 
 These figures are **not added together**: portfolio totals already include individual projects, and modpack and mod downloads can overlap. A reliable all-platform total and an open-source-version-only download total have not been established.
 
+### Quark channel saves (转存)
+
+Maintainer-supplied Wangpantui (网盘推) dashboard screenshots record **1,352 cloud-save events (转存)** for the related **Villager Dusk modpacks**, from **September 28 to December 11, 2026**: **553 mobile saves** and **799 PC saves**. Of these, 1,329 appear in completed weekly records marked approved; the remaining 23 appear in the current, incomplete week marked pending settlement.
+
+A cloud save (转存) means saving shared content into a recipient's cloud drive. These counters provide additional evidence of modpack distribution, but do not establish completed downloads to a device or a deduplicated user count. They are reported separately from public download counters and are not attributed to downloads of this source repository. The evidence is supplied by the maintainer from an account dashboard, rather than a publicly queryable statistics page.
+
+The maintainer also supplied a list of 100 modpack share links generated on December 11, 2026 for convenient access to different packages and versions. Those newly generated links are a distribution inventory, not a per-link record of the historical saves above.
+
 ### Community reach
 
 - The [BBSMC modpack](https://bbsmc.net/modpack/villager-dusk) has **203 project followers**, as checked on December 11, 2026. Followers are separate from downloads and are not unique-user adoption evidence.
