@@ -1,10 +1,10 @@
 # Maintainer development and release history
 
-Verified on **December 11, 2026**. This timeline contains **51 individually checked public videos** about the wider Villager Dusk project family, combining the supplied links with the earlier installation tutorial and removing duplicates. It includes development logs, demonstrations, update announcements, hotfixes, alternative introductions, and releases; it is **not 51 distinct version releases** or a complete project archive. Public Bilibili metadata confirms the listed titles, dates, and uploader account **玩了114514分钟mc (UID 1015730693)**. Dates use UTC+08:00. Titles document what was announced, not independent validation that every advertised fix works.
+Verified on **December 11, 2026**. This timeline contains **54 individually checked public videos** about the wider Villager Dusk project family, combining the supplied links with the earlier installation tutorial and removing duplicates. It includes development logs, demonstrations, update announcements, hotfixes, alternative introductions, and releases; it is **not 54 distinct version releases** or a complete project archive. Public Bilibili metadata confirms the listed titles, dates, and uploader account **玩了114514分钟mc (UID 1015730693)**. Dates use UTC+08:00. Titles document what was announced, not independent validation that every advertised fix works.
 
 ## Start of development
 
-The maintainer states that updates began on **March 24, 2024**. A supplied account-management screenshot shows a development-log entry on that date marked **only visible to the owner**. The maintainer subsequently supplied the [first-video link](https://www.bilibili.com/video/BV1f2421A7Ye/); its public metadata was unavailable during this check (API code 62012), so it is not included among the 51 verified public entries. The March 24 start is supported by the maintainer's statement and screenshot. The earliest independently accessible development log checked here is dated **March 26, 2024**.
+The maintainer states that updates began on **March 24, 2024**. A supplied account-management screenshot shows a development-log entry on that date marked **only visible to the owner**. The maintainer subsequently supplied the [first-video link](https://www.bilibili.com/video/BV1f2421A7Ye/); its public metadata was unavailable during this check (API code 62012), so it is not included among the 54 verified public entries. The March 24 start is supported by the maintainer's statement and screenshot. The earliest independently accessible development log checked here is dated **March 26, 2024**.
 
 The supplied account-search screenshots show **85 matches** for “烦村黄昏” in the maintainer's own videos. This includes announcements, demonstrations, tutorials, gameplay, and private entries; it is not a count of distinct releases, public videos, or player-created videos. This screenshot count has not been independently reproduced through the public profile search.
 
@@ -65,10 +65,19 @@ Original titles are retained, including specific suffixes such as **3.0.3c**. A 
 | 2026-09-22 | [烦村黄昏3.6.3版本正式发布！](https://www.bilibili.com/video/BV1UchE6VE5q/) | [Bilibili API](https://api.bilibili.com/x/web-interface/view?bvid=BV1UchE6VE5q) |
 | 2026-10-07 | [烦村黄昏整合包3.6.4版本正式发布！](https://www.bilibili.com/video/BV1JSHC65E3P/) | [Bilibili API](https://api.bilibili.com/x/web-interface/view?bvid=BV1JSHC65E3P) |
 | 2026-10-25 | [烦村黄昏3.6.5版本正式发布！](https://www.bilibili.com/video/BV1KWH56zEch/) | [Bilibili API](https://api.bilibili.com/x/web-interface/view?bvid=BV1KWH56zEch) |
+| 2026-11-03 | [烦村黄昏整合包更新小游戏服务器](https://www.bilibili.com/video/BV1FV4G6TEzV/) | [Bilibili API](https://api.bilibili.com/x/web-interface/view?bvid=BV1FV4G6TEzV) |
+| 2026-11-08 | [用全新的战斗方式玩起床战争是什么体验？\[烦村黄昏服务器演示\]](https://www.bilibili.com/video/BV1hLW76bEBH/) | [Bilibili API](https://api.bilibili.com/x/web-interface/view?bvid=BV1hLW76bEBH) |
+| 2026-11-22 | [烦村黄昏生物斗蛐蛐(2)](https://www.bilibili.com/video/BV1Ecy7zrEvB/) | [Bilibili API](https://api.bilibili.com/x/web-interface/view?bvid=BV1Ecy7zrEvB) |
+
+## Server development and 3.6.7 release showcase
+
+The November 3 video announces a minigame-server update. The November 8 server demonstration describes the required modpack client, access instructions, and player-support channels; it asks bug reporters to provide screenshots or logs and reproduction context. These are public development and support communications, not verified server uptime or player-count measurements.
+
+The November 22 upload retains its original title **烦村黄昏生物斗蛐蛐(2)**. Its public description explicitly identifies the current video as the **3.6.7 release video**. It is therefore recorded as a release/gameplay showcase, not renamed to imply a different original title. The same description lists no separate 3.6.6 release video; none is invented here.
 
 ## Scope and verification
 
-The checked records run from March 26, 2024 through October 25, 2026. The recent 3.6.x announcements are 3.6.0 (June 27), 3.6.1 (July 21), 3.6.2 (August 31), 3.6.3 (September 22), 3.6.4 (October 7), and 3.6.5 (October 25), all in 2026.
+The checked records run from March 26, 2024 through November 22, 2026. The recent 3.6.x announcements are 3.6.0 (June 27), 3.6.1 (July 21), 3.6.2 (August 31), 3.6.3 (September 22), 3.6.4 (October 7), and 3.6.5 (October 25), all in 2026.
 
 This documents the wider project's development, releases, and player guidance. It does not imply that every historical version shares the current repository's AGPL-3.0 license or that open-source maintenance began in March 2024. The existing source revision and published binaries must still be matched separately. Video views are not used as download or user counts in this timeline.
 
