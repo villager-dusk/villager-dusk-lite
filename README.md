@@ -26,7 +26,7 @@ These figures are **not added together**: portfolio totals already include indiv
 
 ### Maintenance and technical contributions
 
-The repository history identifies **villager-dusk** as the author of the following public code changes:
+Public maintenance evidence includes code changes authored by **villager-dusk** and separately published releases:
 
 - **July 6, 2026:** [Forge 1.20.1 source update](https://github.com/villager-dusk/villager-dusk-lite/commit/572c50681d0da2d171c714119435e754ffd44ec0), recorded as “For minecraft 1.20.1forge”.
 - **July 22, 2026:** [NullEntity.java update](https://github.com/villager-dusk/villager-dusk-lite/commit/54728f6834602592e5e329b4d8a33587efd0e2ef), covering entity behavior and weapon-management code. This is evidence of implementation work, not a claim that every change has been validated in game.
