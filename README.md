@@ -75,6 +75,8 @@ My public maintenance records include code changes under **villager-dusk** and s
 
 My latest gameplay-code update in the [public history](https://github.com/villager-dusk/villager-dusk-lite/commits/main/) is dated July 22, 2026; the later documentation and license-label changes are separate. I updated the related [BBSMC modpack](https://bbsmc.net/modpack/villager-dusk) on November 25, 2026, which records distribution maintenance rather than a new code commit here. The checked-in mod metadata says 3.3.8, so I do not present this source tree as a verified match for the published 3.3.9 binaries.
 
+My GitHub source updates have been infrequent because, in my experience, very few players visit the repository to read the source code of the mods in my modpack. Most of my community is interested in playing the project, so I have focused my effort on player-facing development and releases rather than regularly synchronizing this public source repository.
+
 I share this source so Minecraft developers can study concrete examples of custom combat entities, weapon behavior, and visual-effect integration. The evidence above shows community interest in my project family; I do not present it as proof that other open-source projects depend on this repository.
 
 ### Why I am applying for Codex support
