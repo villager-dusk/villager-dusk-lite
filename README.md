@@ -38,11 +38,11 @@ The maintainer describes the community as primarily players, many without progra
 
 The maintainer casually selected **19 public Bilibili uploads from 17 uploader accounts** as a small, non-exhaustive subset of player videos about the wider Villager Dusk project family. The maintainer reports that many more community videos exist beyond the links listed here. No total number of community videos is estimated from this subset. Public titles, descriptions, or tags reference the project; the checked accounts differ from the maintainer's linked account. Examples from the supplied links include:
 
-- [Villager Dusk Lite — 烦村黄昏Lite版](https://www.bilibili.com/video/BV1wxKm6WEZS/) by Benjamin吴博士.
-- [Survival speedrun — 我的世界烦村黄昏 生存速通 上](https://www.bilibili.com/video/BV1PeZKBqExR/) by 郑天Sky.
-- [Multiplayer survival, episode 1 — 烦村黄昏多人生存(第一期)](https://www.bilibili.com/video/BV1ENTXzLEib/) by 有人不能吃.
-- [Weapon ability test — 测试个烦村黄昏武器能力](https://www.bilibili.com/video/BV1fwWczVEWk/) by 四影之眼GameWriter.
-- [Combat demonstration — 烦村黄昏战斗演示](https://www.bilibili.com/video/BV15y6iB8Eaq/) by MC-1212.
+- [Villager Dusk Lite — 烦村黄昏Lite版](https://www.bilibili.com/video/BV1wxKm6WEZS/)
+- [Survival speedrun — 我的世界烦村黄昏 生存速通 上](https://www.bilibili.com/video/BV1PeZKBqExR/)
+- [Multiplayer survival, episode 1 — 烦村黄昏多人生存(第一期)](https://www.bilibili.com/video/BV1ENTXzLEib/)
+- [Weapon ability test — 测试个烦村黄昏武器能力](https://www.bilibili.com/video/BV1fwWczVEWk/)
+- [Combat demonstration — 烦村黄昏战斗演示](https://www.bilibili.com/video/BV15y6iB8Eaq/)
 
 See the [full 19-video sample and verification notes](docs/community-videos.md) for original titles, uploader links, publication dates, and metadata sources. The sample's view counters totaled **94,308 on December 11, 2026**; this is video reach, separate from software downloads and cloud saves. This non-exhaustive sample includes different project versions and modpacks, and is not a count of users of this source revision. Metadata was checked; full video playback was not reviewed.
 
