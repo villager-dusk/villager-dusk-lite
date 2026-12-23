@@ -14,17 +14,6 @@ I maintain this **Minecraft Forge 1.20.1** combat mod inspired by Annoying Villa
 | How does combat interact with inventory? | Compare [InventoryManagerGoal](src/main/java/net/mcreator/buxin/ai/InventoryManagerGoal.java) with the [entity and weapon update](https://github.com/villager-dusk/villager-dusk-lite/commit/54728f6834602592e5e329b4d8a33587efd0e2ef) in [NullEntity](src/main/java/net/mcreator/buxin/entity/e_null/NullEntity.java). |
 | What bounds the work for each arrow? | [TrailRenderer](src/main/java/net/mcreator/buxin/client/arrow_trail/TrailRenderer.java) keeps at most 20 positions per moving trail and retires faded sessions. This bounds history per trail, while the number of active arrows still matters. |
 
-## Distribution snapshot
-
-The [CurseForge file list](https://www.curseforge.com/minecraft/mc-mods/villager-dusk-lite/files/all) separates the Forge 1.20.1 releases from the 1.19.2 line. On December 23, 2026 it showed the following counters.
-
-| Minecraft 1.20.1 file | Published | Downloads | Relationship to this tree |
-| --- | --- | ---: | --- |
-| [3.3.9](https://www.curseforge.com/minecraft/mc-mods/villager-dusk-lite/files/8544362) | July 31, 2026 | 4.2K | Newer than the checked-in version label |
-| 3.3.8 | June 28, 2026 | 774 | Same version label, binary correspondence unverified |
-
-These files are included in the **7.2K** mod downloads across versions. The [author catalog](https://www.curseforge.com/members/PlayedMinecraftFor114514min/projects) lists **5.2K** downloads for the separate modpack and **70.1K** across **21 projects**, including both the mod and modpack. These counters cannot establish unique players or downloads of a specific Git commit.
-
 ## Project Impact & Community Adoption
 
 <details>
