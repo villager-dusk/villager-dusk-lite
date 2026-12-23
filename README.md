@@ -16,11 +16,21 @@ I maintain this **Minecraft Forge 1.20.1** combat mod inspired by Annoying Villa
 
 ## Distribution snapshot
 
-On December 23, 2026, the [CurseForge author page](https://www.curseforge.com/members/PlayedMinecraftFor114514min/projects) showed **7.2K mod downloads** across versions and **5.2K modpack downloads**. Both are included in the **70.1K** portfolio counter across **21 projects**. The platform does not isolate AGPL downloads or unique players. The historical figures below retain their original dates.
+The [CurseForge file list](https://www.curseforge.com/minecraft/mc-mods/villager-dusk-lite/files/all) separates the Forge 1.20.1 releases from the 1.19.2 line. On December 23, 2026 it showed the following counters.
+
+| Minecraft 1.20.1 file | Published | Downloads | Relationship to this tree |
+| --- | --- | ---: | --- |
+| [3.3.9](https://www.curseforge.com/minecraft/mc-mods/villager-dusk-lite/files/8544362) | July 31, 2026 | 4.2K | Newer than the checked-in version label |
+| 3.3.8 | June 28, 2026 | 774 | Same version label, binary correspondence unverified |
+
+These files are included in the **7.2K** mod downloads across versions. The [author catalog](https://www.curseforge.com/members/PlayedMinecraftFor114514min/projects) lists **5.2K** downloads for the separate modpack and **70.1K** across **21 projects**, including both the mod and modpack. These counters cannot establish unique players or downloads of a specific Git commit.
 
 ## Project Impact & Community Adoption
 
-### Publicly verifiable usage
+<details>
+<summary>Earlier distribution figures and cloud saves · December 11, 2026</summary>
+
+### Historical download counters
 
 I report the following platform download counters as of **December 11, 2026**. They measure downloads, not unique users or verified active installations. I retain rounded figures as displayed by each source.
 
@@ -40,6 +50,8 @@ My Wangpantui (网盘推) dashboard screenshots record **1,352 cloud-save events
 A cloud save (转存) means saving shared content into a recipient's cloud drive. These counters provide additional evidence of modpack distribution, but do not establish completed downloads to a device or a deduplicated user count. I report them separately from public download counters and do not attribute them to downloads of this source repository. I provide this evidence from my account dashboard; the counters are not available on a publicly queryable statistics page.
 
 On December 11, 2026, I generated a list of 100 modpack share links to make different packages and versions easier to access. These newly generated links form a distribution inventory; they do not provide a per-link record of the historical saves above.
+
+</details>
 
 ### Community reach
 
