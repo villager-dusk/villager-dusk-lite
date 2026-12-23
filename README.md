@@ -1,8 +1,22 @@
 # Villager Dusk Lite
 
-I develop and maintain Villager Dusk, Minecraft combat content inspired by Annoying Villagers, with custom characters, skills, weapons, and visual effects. Here I share the Forge **1.20.1** source tree for Villager Dusk Lite; my published downloads also include other versions.
+I maintain this **Minecraft Forge 1.20.1** combat mod inspired by Annoying Villagers. Its Java code coordinates NPC decisions, weapon handling and client-side effects.
 
-[Download the mod](https://www.curseforge.com/minecraft/mc-mods/villager-dusk-lite) · [Project website](https://villager-dusk.github.io/) · [Source license](LICENSE)
+[Install from CurseForge](https://www.curseforge.com/minecraft/mc-mods/villager-dusk-lite) · [Build and contribute](CONTRIBUTING.md) · [Release timeline](docs/maintenance-history.md) · [Community videos](docs/community-videos.md) · [Website](https://villager-dusk.github.io/)
+
+**Choose the right version.** This [AGPL-3.0-only](LICENSE) tree identifies itself as **3.3.8** in [mods.toml](src/main/resources/META-INF/mods.toml). CurseForge also distributes 3.3.9 and a separately licensed 1.19.2 line. For play, use the release file and dependencies for your Forge profile. The [modpack](https://www.curseforge.com/minecraft/modpacks/villager-dusk-lite-modpack) is a separate installation.
+
+## From AI decisions to rendering
+
+| Question | Where to look |
+| --- | --- |
+| When can an NPC start mining? | [AutoMineGoal](src/main/java/net/mcreator/buxin/ai/AutoMineGoal.java) checks cooldown and time of day before searching for a block. |
+| How does combat interact with inventory? | Compare [InventoryManagerGoal](src/main/java/net/mcreator/buxin/ai/InventoryManagerGoal.java) with the [entity and weapon update](https://github.com/villager-dusk/villager-dusk-lite/commit/54728f6834602592e5e329b4d8a33587efd0e2ef) in [NullEntity](src/main/java/net/mcreator/buxin/entity/e_null/NullEntity.java). |
+| What bounds the work for each arrow? | [TrailRenderer](src/main/java/net/mcreator/buxin/client/arrow_trail/TrailRenderer.java) keeps at most 20 positions per moving trail and retires faded sessions. This bounds history per trail, while the number of active arrows still matters. |
+
+## Distribution snapshot
+
+On December 23, 2026, the [CurseForge author page](https://www.curseforge.com/members/PlayedMinecraftFor114514min/projects) showed **7.2K mod downloads** across versions and **5.2K modpack downloads**. Both are included in the **70.1K** portfolio counter across **21 projects**. The platform does not isolate AGPL downloads or unique players. The historical figures below retain their original dates.
 
 ## Project Impact & Community Adoption
 
@@ -32,7 +46,7 @@ On December 11, 2026, I generated a list of 100 modpack share links to make diff
 My community consists primarily of players, many without programming experience, so few participate through GitHub Stars or Issues. Those signals give only a partial view of my audience. I report distribution counters above with their scope and limitations, and I plan to document dated community reports, release notes, and verified fixes. I do not take the absence of GitHub activity as evidence of satisfaction or reliability.
 
 - The [BBSMC modpack](https://bbsmc.net/modpack/villager-dusk) has **203 project followers**, as checked on December 11, 2026. Followers are separate from downloads and are not unique-user adoption evidence.
-- I share project demonstrations on [Bilibili](https://space.bilibili.com/1015730693), also linked from my [project website](https://villager-dusk.github.io/). I do not claim a Bilibili follower or cumulative video-view total here because those counters have not been independently verified for this update. These would measure audience reach, not software downloads.
+- I share project demonstrations on [Bilibili](https://space.bilibili.com/1015730693), also linked from my [project website](https://villager-dusk.github.io/). The public profile displayed approximately 48,000 followers on December 23, 2026. This is channel-wide audience reach.
 
 ### Player-created videos
 
@@ -70,38 +84,16 @@ I have collected the [development timeline and 54 individually checked public vi
 My public maintenance records include code changes under **villager-dusk** and separately published releases:
 
 - **July 6, 2026:** [Forge 1.20.1 source update](https://github.com/villager-dusk/villager-dusk-lite/commit/572c50681d0da2d171c714119435e754ffd44ec0), recorded as “For minecraft 1.20.1forge”.
-- **July 22, 2026:** [NullEntity.java update](https://github.com/villager-dusk/villager-dusk-lite/commit/54728f6834602592e5e329b4d8a33587efd0e2ef), covering entity behavior and weapon-management code. This records my implementation work; I do not claim that every change has been validated in game.
+- **July 22, 2026 UTC:** [NullEntity.java update](https://github.com/villager-dusk/villager-dusk-lite/commit/54728f6834602592e5e329b4d8a33587efd0e2ef), covering entity behavior and weapon-management code. This records my implementation work; I do not claim that every change has been validated in game.
 - **July 31, 2026:** the [CurseForge file history](https://www.curseforge.com/minecraft/mc-mods/villager-dusk-lite/files/all) lists 3.3.9 releases for Minecraft 1.19.2 and 1.20.1.
 
-My latest gameplay-code update in the [public history](https://github.com/villager-dusk/villager-dusk-lite/commits/main/) is dated July 22, 2026; the later documentation and license-label changes are separate. I updated the related [BBSMC modpack](https://bbsmc.net/modpack/villager-dusk) on November 25, 2026, which records distribution maintenance rather than a new code commit here. The checked-in mod metadata says 3.3.8, so I do not present this source tree as a verified match for the published 3.3.9 binaries.
+My latest gameplay-code update in the [public history](https://github.com/villager-dusk/villager-dusk-lite/commits/main/) is dated July 22, 2026 UTC; the later documentation and license-label changes are separate. I updated the related [BBSMC modpack](https://bbsmc.net/modpack/villager-dusk) on November 25, 2026, which records distribution maintenance rather than a new code commit here. The checked-in mod metadata says 3.3.8, so I do not present this source tree as a verified match for the published 3.3.9 binaries.
 
 My GitHub source updates have been infrequent because, in my experience, very few players visit the repository to read the source code of the mods in my modpack. Most of my community is interested in playing the project, so I have focused my effort on player-facing development and releases rather than regularly synchronizing this public source repository.
 
 I share this source so Minecraft developers can study concrete examples of custom combat entities, weapon behavior, and visual-effect integration. The evidence above shows community interest in my project family; I do not present it as proof that other open-source projects depend on this repository.
 
-### Why I am applying for Codex support
-
-I am applying for Codex for Open Source support to help me continue developing Villager Dusk and make its public source easier to understand, maintain, and contribute to. I have been posting development updates since March 2024, and the linked history documents my work on combat mechanics, entities, weapons, visual effects, modpack releases, player guidance, and server development. I want to build on that work with better documentation, more reproducible fixes, and clearer links between the code I publish and the versions players use.
-
-Most people in my community are players rather than programmers. Their participation is often visible through gameplay videos, downloads, cloud saves, and community discussions rather than GitHub Stars or Issues. I hope the linked public records and the separately identified dashboard evidence help explain that context. I would be grateful for the opportunity to receive Codex support for the ongoing work behind this project.
-
-### How I would use the support
-
-My proposed priorities are:
-
-1. **Make the source easier to use.** I would use Codex to help document the development environment, dependency versions, project structure, and setup requirements. I also want to map published files to source revisions so another developer can tell what a checkout contains and where gaps still need to be resolved.
-
-2. **Turn reproducible feedback into actionable fixes.** I would use it to help organize player reports, examine logs, narrow down reproduction steps, and prepare focused code changes. Where a report can be reproduced, I want to record the cause, the affected version, the change made, and the validation result so future maintenance can build on that evidence.
-
-3. **Improve checks around combat and entity behavior.** I would use Codex to help review weapon and entity lifecycles, saved-state restoration, and client/server behavior, then prepare suitable regression checks. Gameplay and visual changes would still need checks in Minecraft; a code review alone would not establish that a fix works in game.
-
-4. **Investigate performance with measurements.** I would use it to help identify costly entity or visual-effect behavior and design repeatable comparisons. I want performance work to include the test conditions and measured results, so any claimed improvement can be assessed rather than inferred from a code change.
-
-5. **Improve documentation and contribution guidance.** I would use Codex to help maintain release notes, known-issue descriptions, dependency information, and contribution instructions. I also want clearer third-party asset notices that preserve the relevant rights holders' original licenses alongside this repository's AGPL-3.0 license.
-
-6. **Support careful code review and release preparation.** I would use it to help examine changes, prepare test checklists, and draft accurate release documentation. I would retain responsibility for reviewing proposed changes, deciding what to merge, and distinguishing completed validation from work that remains unverified.
-
-These are the directions I would prioritize with support, rather than completed outcomes or a fixed release schedule. I sincerely hope my application can be considered in light of the development history and community use documented here. Codex support would help me devote more of my development effort to making the project reliable for players and useful to developers who want to study or contribute to its source.
+See my [maintenance plans and Codex support request](docs/support-plans.md) for proposed work.
 
 ## Source, releases, and licensing
 
