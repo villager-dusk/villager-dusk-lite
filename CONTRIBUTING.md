@@ -4,6 +4,17 @@
 
 Create a new Minecraft 1.20.1 Forge profile with Java 17. Select a matching [published file](https://www.curseforge.com/minecraft/mc-mods/villager-dusk-lite/files/all), install its listed dependencies and place the JAR in the profile’s `mods/` directory. Start the client and check the Mods screen for the expected version. Test in a disposable world before loading a save. Keep 1.19.2 files in another profile.
 
+## Compatibility
+
+| Target | Scope |
+| --- | --- |
+| Minecraft 1.20.1 · Forge · Java 17 | Target of the public source. Report the exact Forge build and dependency versions. |
+| Minecraft 1.19.2 | Separate [release and license line](https://www.curseforge.com/minecraft/mc-mods/villager-dusk-lite/license). Keep its saves and dependencies separate. |
+| Fabric, NeoForge and other versions | Compatibility has not been established for this tree. |
+| Modpacks and servers | Reproduce in a minimal profile where possible. Record any configuration or client/server differences. |
+
+GitHub source archives are for development. A matching version label alone cannot establish that a downloaded JAR came from a specific commit.
+
 ## Work on the public source
 
 1. Clone [this repository](https://github.com/villager-dusk/villager-dusk-lite) and enter its root. Set `JAVA_HOME` to a JDK 17 installation. Check `java -version` and `gradle --version`.
@@ -12,6 +23,8 @@ Create a new Minecraft 1.20.1 Forge profile with Java 17. Select a matching [pub
 4. Run `gradle build --stacktrace`. After success inspect `build/libs/`. Use `gradle runClient` for a development session. Record the actual Java, Gradle and Forge versions. A clean build and release parity remain unverified.
 
 ## Report or propose a change
+
+For sensitive concerns use [private reporting](SECURITY.md). For ordinary problems, [open a bug report](https://github.com/villager-dusk/villager-dusk-lite/issues/new?template=bug_report.md) in English or Chinese. I review reports as time permits, without a fixed response or release schedule. Add new evidence to the existing thread if the same problem has already been reported.
 
 Search [issues](https://github.com/villager-dusk/villager-dusk-lite/issues) first. Include your source SHA or exact release filename, loader, dependencies, client or server, expected behavior and shortest reproduction. Remove account details, server addresses and local paths from logs.
 

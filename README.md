@@ -6,6 +6,14 @@ I maintain this **Minecraft Forge 1.20.1** combat mod inspired by Annoying Villa
 
 **Choose the right version.** This [AGPL-3.0-only](LICENSE) tree identifies itself as **3.3.8** in [mods.toml](src/main/resources/META-INF/mods.toml). CurseForge also distributes 3.3.9 and a separately licensed 1.19.2 line. For play, use the release file and dependencies for your Forge profile. The [modpack](https://www.curseforge.com/minecraft/modpacks/villager-dusk-lite-modpack) is a separate installation.
 
+## Maintenance · December 1–24, 2026
+
+[Changelog](CHANGELOG.md) · [Source previews](https://github.com/villager-dusk/villager-dusk-lite/releases) · [Report a bug](https://github.com/villager-dusk/villager-dusk-lite/issues/new?template=bug_report.md) · [Security](SECURITY.md) · [Compatibility](CONTRIBUTING.md#compatibility)
+
+This month’s [Java history](https://github.com/villager-dusk/villager-dusk-lite/commits/main/src/main/java/) includes one rendering change. The [purple obsidian projectile renderer](src/main/java/net/mcreator/buxin/event/PurpleObsidianEntityTrailRenderer.java) now reuses trail points between frames. The December source preview has no installable mod JAR. No new CurseForge file or confirmed gameplay fix is recorded for this period.
+
+**Next checks** · Reproduce a clean Forge build, compare trail shape and fade timing in the same scene, and record the source commit alongside the next playable release. These checks are pending.
+
 ## From AI decisions to rendering
 
 | Question | Where to look |
@@ -87,8 +95,9 @@ My public maintenance records include code changes under **villager-dusk** and s
 - **July 6, 2026:** [Forge 1.20.1 source update](https://github.com/villager-dusk/villager-dusk-lite/commit/572c50681d0da2d171c714119435e754ffd44ec0), recorded as “For minecraft 1.20.1forge”.
 - **July 22, 2026 UTC:** [NullEntity.java update](https://github.com/villager-dusk/villager-dusk-lite/commit/54728f6834602592e5e329b4d8a33587efd0e2ef), covering entity behavior and weapon-management code. This records my implementation work; I do not claim that every change has been validated in game.
 - **July 31, 2026:** the [CurseForge file history](https://www.curseforge.com/minecraft/mc-mods/villager-dusk-lite/files/all) lists 3.3.9 releases for Minecraft 1.19.2 and 1.20.1.
+- **December 24, 2026:** [Projectile trail update](https://github.com/villager-dusk/villager-dusk-lite/commit/4bc93c44470574566303fa2f8c6326678c04d667) removed a per-frame history copy. In-game validation remains pending.
 
-My latest gameplay-code update in the [public history](https://github.com/villager-dusk/villager-dusk-lite/commits/main/) is dated July 22, 2026 UTC; the later documentation and license-label changes are separate. I updated the related [BBSMC modpack](https://bbsmc.net/modpack/villager-dusk) on November 25, 2026, which records distribution maintenance rather than a new code commit here. The checked-in mod metadata says 3.3.8, so I do not present this source tree as a verified match for the published 3.3.9 binaries.
+I updated the related [BBSMC modpack](https://bbsmc.net/modpack/villager-dusk) on November 25, 2026, which records distribution maintenance rather than a new code commit here. The checked-in mod metadata says 3.3.8, so I do not present this source tree as a verified match for the published 3.3.9 binaries.
 
 My GitHub source updates have been infrequent because, in my experience, very few players visit the repository to read the source code of the mods in my modpack. Most of my community is interested in playing the project, so I have focused my effort on player-facing development and releases rather than regularly synchronizing this public source repository.
 
