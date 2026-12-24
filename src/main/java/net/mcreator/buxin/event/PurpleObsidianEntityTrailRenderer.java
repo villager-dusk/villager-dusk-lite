@@ -27,10 +27,10 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
-import java.util.concurrent.ConcurrentLinkedDeque;
 
 @Mod.EventBusSubscriber(Dist.CLIENT)
 public class PurpleObsidianEntityTrailRenderer {
+    private static final int MAX_HISTORY_SIZE = 20;
     protected static final Map<Integer, TrailSession> activeTrails = new ConcurrentHashMap();
     public PurpleObsidianEntityTrailRenderer() {
     }
@@ -50,10 +50,10 @@ public class PurpleObsidianEntityTrailRenderer {
                 if (isMoving) {
                     session.isFading = false;
                     session.decayFactor = 1.0F;
-                    session.positionHistory.addFirst(entity.position());
-                    if (session.positionHistory.size() > 20) {
-                        session.positionHistory.pollLast();
+                    if (session.positionHistory.size() == MAX_HISTORY_SIZE) {
+                        session.positionHistory.remove(MAX_HISTORY_SIZE - 1);
                     }
+                    session.positionHistory.add(0, entity.position());
                 } else {
                     session.isFading = true;
                     session.decayFactor -= 0.2F;
@@ -97,7 +97,7 @@ public class PurpleObsidianEntityTrailRenderer {
             while(true) {
                 Map.Entry entry;
                 TrailSession session;
-                ArrayList points;
+                List<Vec3> points;
                 do {
                     if (!var8.hasNext()) {
                         RenderSystem.enableCull();
@@ -107,12 +107,12 @@ public class PurpleObsidianEntityTrailRenderer {
 
                     entry = var8.next();
                     session = (TrailSession)entry.getValue();
-                    points = new ArrayList(session.positionHistory);
+                    points = session.positionHistory;
                 } while(points.size() < 2);
 
                 Entity entity = mc.level.getEntity((Integer)entry.getKey());
-                Vec3 interpolatedPos = entity != null && !session.isFading ? entity.position() : (Vec3)points.get(0);
-                Vec3 secondPoint = (Vec3)points.get(1);
+                Vec3 interpolatedPos = entity != null && !session.isFading ? entity.position() : points.get(0);
+                Vec3 secondPoint = points.get(1);
                 Vec3 flightDirection = interpolatedPos.subtract(secondPoint).normalize();
                 Vec3 startPoint = interpolatedPos.add(flightDirection.scale(0.5));
                 float currentWidth = 0.22F * session.decayFactor;
@@ -138,7 +138,7 @@ public class PurpleObsidianEntityTrailRenderer {
         int totalPoints = points.size();
 
         for(int i = 0; i < totalPoints; ++i) {
-            Vec3 currentPoint = i == 0 ? startPoint : (Vec3)points.get(i);
+            Vec3 currentPoint = i == 0 ? startPoint : points.get(i);
             float relX = (float)(currentPoint.x - cameraPos.x);
             float relY = (float)(currentPoint.y - cameraPos.y);
             float relZ = (float)(currentPoint.z - cameraPos.z);
@@ -153,7 +153,8 @@ public class PurpleObsidianEntityTrailRenderer {
     }
 
     protected static class TrailSession {
-        ConcurrentLinkedDeque<Vec3> positionHistory = new ConcurrentLinkedDeque<>();
+        // Client ticks update the list between frames. Both strips read the same points.
+        final List<Vec3> positionHistory = new ArrayList<>(MAX_HISTORY_SIZE);
         float decayFactor = 1.0F;
         boolean isFading = false;
 
