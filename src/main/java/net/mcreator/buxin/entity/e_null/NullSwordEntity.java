@@ -38,7 +38,7 @@ import java.util.EnumSet;
 import java.util.Random;
 import java.util.UUID;
 
-public class NullSwordEntity extends Monster {
+public class NullSwordEntity extends Monster implements NullWeaponEntity {
     private UUID nullUUID;
     private NullEntity nullEntity;
 

@@ -3,7 +3,6 @@ package net.mcreator.buxin.entity;
 
 import net.mcreator.buxin.init.BuxinModEntities;
 import net.mcreator.buxin.procedures.AnYingHeiYaoShiFaSheQiTouZhiWuFeiXingKeProcedure;
-import net.minecraft.network.protocol.game.ClientGamePacketListener;
 import net.minecraft.network.protocol.Packet;
 import net.minecraft.network.protocol.game.ClientGamePacketListener;
 import net.minecraft.resources.ResourceLocation;
@@ -14,13 +13,10 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.projectile.AbstractArrow;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
-import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.api.distmarker.OnlyIn;
 import net.minecraftforge.network.NetworkHooks;
 import net.minecraftforge.network.PlayMessages;
 import net.minecraftforge.registries.ForgeRegistries;
 
-@OnlyIn(Dist.CLIENT)
 public class AnYingHeiYaoShiFaSheQiEntity extends AbstractArrow {
     public AnYingHeiYaoShiFaSheQiEntity(PlayMessages.SpawnEntity packet, Level world) {
         super(BuxinModEntities.AN_YING_HEI_YAO_SHI_FA_SHE_QI.get(), world);

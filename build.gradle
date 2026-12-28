@@ -19,11 +19,22 @@ mixin {
     config "buxinmod.mixins.json"
 }
 
-version = '1.0'
-group = 'com.yourname.modid'
-archivesBaseName = 'modid'
+version = mod_version
+group = mod_group_id
+archivesBaseName = mod_id
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+// ForgeGradle resolves the access-transformed Minecraft JAR during configuration.
+// Keep it on the compiler classpath for 'clean build'. A standalone clean still clears it.
+tasks.named('clean', Delete) {
+    doFirst {
+        if (gradle.taskGraph.hasTask(':compileJava')) {
+            def cache = file('build/fg_cache')
+            setDelete((buildDir.listFiles() ?: []).findAll { it != cache })
+        }
+    }
+}
 
 minecraft {
     mappings channel: 'official', version: '1.20.1'
@@ -37,7 +48,7 @@ minecraft {
             property 'forge.logging.console.level', 'debug'
             args '-mixin.config=buxinmod.mixins.json'
             mods {
-                examplemod {
+                buxin {
                     source sourceSets.main
                 }
             }
@@ -49,7 +60,7 @@ minecraft {
             property 'forge.logging.console.level', 'debug'
             args '-mixin.config=buxinmod.mixins.json'
             mods {
-                examplemod {
+                buxin {
                     source sourceSets.main
                 }
             }
@@ -78,7 +89,7 @@ tasks.withType(JavaCompile).configureEach {
 jarJar.enable()
 
 dependencies {
-    minecraft 'net.minecraftforge:forge:1.20.1-47.4.10'
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
 
     implementation fg.deobf("curse.maven:epic-fight-mod-405076:6145747")
     implementation fg.deobf("curse.maven:geckolib-388172:7553267")

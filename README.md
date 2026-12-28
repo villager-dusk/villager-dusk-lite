@@ -6,13 +6,15 @@ I maintain this **Minecraft Forge 1.20.1** combat mod inspired by Annoying Villa
 
 **Choose the right version.** This [AGPL-3.0-only](LICENSE) tree identifies itself as **3.3.8** in [mods.toml](src/main/resources/META-INF/mods.toml). CurseForge also distributes 3.3.9 and a separately licensed 1.19.2 line. For play, use the release file and dependencies for your Forge profile. The [modpack](https://www.curseforge.com/minecraft/modpacks/villager-dusk-lite-modpack) is a separate installation.
 
-## Maintenance · December 1–24, 2026
+## Maintenance · December 2026
 
 [Changelog](CHANGELOG.md) · [Source previews](https://github.com/villager-dusk/villager-dusk-lite/releases) · [Report a bug](https://github.com/villager-dusk/villager-dusk-lite/issues/new?template=bug_report.md) · [Security](SECURITY.md) · [Compatibility](CONTRIBUTING.md#compatibility)
 
-This month’s [Java history](https://github.com/villager-dusk/villager-dusk-lite/commits/main/src/main/java/) includes one rendering change. The [purple obsidian projectile renderer](src/main/java/net/mcreator/buxin/event/PurpleObsidianEntityTrailRenderer.java) now reuses trail points between frames. The December source preview has no installable mod JAR. No new CurseForge file or confirmed gameplay fix is recorded for this period.
+The [purple obsidian projectile renderer](src/main/java/net/mcreator/buxin/event/PurpleObsidianEntityTrailRenderer.java) now reuses trail points between frames. The December 24 source preview has no installable mod JAR.
 
-**Next checks** · Reproduce a clean Forge build, compare trail shape and fade timing in the same scene, and record the source commit alongside the next playable release. These checks are pending.
+On December 28 I restored the [Gradle launchers](CONTRIBUTING.md) and the missing interface for Null’s five summoned tools. A fresh checkout of the build inputs passed `clean build` on Windows with JDK 17 and cached Forge dependencies. See the [changelog](CHANGELOG.md) for verification details.
+
+**Next checks** · Compare trail shape and fade timing in the same scene and record the source commit alongside the next playable release.
 
 ## From AI decisions to rendering
 
@@ -110,7 +112,7 @@ See my [maintenance plans and Codex support request](docs/support-plans.md) for 
 - I publish this repository under **GNU Affero General Public License, version 3 (AGPL-3.0-only)**. I have kept the existing [LICENSE](LICENSE) text and aligned the [mod metadata](src/main/resources/META-INF/mods.toml) and [Gradle license property](gradle.properties) with it. Third-party components and assets retain their original licenses; I do not relicense them through this project-level statement.
 - The [CurseForge license notice](https://www.curseforge.com/minecraft/mc-mods/villager-dusk-lite/license) states that the **1.19.2 version is ARR** and the **1.20.1 version is GNU**. The general project label is “Custom License”.
 - I have aligned this repository's license labels with its existing license. I have not changed notices on external platforms or the terms of separately distributed historical versions and modpacks.
-- My checked-in Forge 1.20.1 / Java 17 setup is in [build.gradle](build.gradle). I do not claim a verified clean build or equivalence to release binaries from this documentation update.
+- See [build.gradle](build.gradle) for the Forge 1.20.1 / Java 17 setup. Equivalence to the binaries published on CurseForge has not been verified.
 
 ## Feedback and contributions
 

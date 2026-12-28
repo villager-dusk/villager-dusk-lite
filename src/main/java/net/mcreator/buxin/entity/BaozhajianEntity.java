@@ -4,7 +4,6 @@ package net.mcreator.buxin.entity;
 import net.mcreator.buxin.init.BuxinModEntities;
 import net.mcreator.buxin.procedures.BaozhajianDangTouSheWuJiZhongWanJiaShiProcedure;
 import net.mcreator.buxin.procedures.BaozhajianTouZhiWuFeiXingKeProcedure;
-import net.minecraft.network.protocol.game.ClientGamePacketListener;
 import net.minecraft.network.protocol.Packet;
 import net.minecraft.network.protocol.game.ClientGamePacketListener;
 import net.minecraft.resources.ResourceLocation;
@@ -17,13 +16,10 @@ import net.minecraft.world.entity.projectile.AbstractArrow;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.BlockHitResult;
-import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.api.distmarker.OnlyIn;
 import net.minecraftforge.network.NetworkHooks;
 import net.minecraftforge.network.PlayMessages;
 import net.minecraftforge.registries.ForgeRegistries;
 
-@OnlyIn(value = Dist.CLIENT)
 public class BaozhajianEntity extends AbstractArrow {
 	public BaozhajianEntity(PlayMessages.SpawnEntity packet, Level world) {
 		super(BuxinModEntities.BAOZHAJIAN.get(), world);

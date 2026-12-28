@@ -10,7 +10,7 @@
       "item": "minecraft:redstone_block"
     },
     "3": {
-      "item": "minecraft:redstone_wire"
+      "item": "minecraft:redstone"
     },
     "4": {
       "item": "minecraft:redstone_block"
@@ -19,7 +19,7 @@
       "item": "minecraft:stick"
     },
     "7": {
-      "item": "minecraft:redstone_wire"
+      "item": "minecraft:redstone"
     }
   },
   "result": {

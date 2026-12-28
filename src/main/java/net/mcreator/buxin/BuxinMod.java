@@ -68,6 +68,7 @@ import net.minecraftforge.fml.ModLoadingContext;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.config.ModConfig;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
+import net.minecraftforge.fml.loading.FMLEnvironment;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.network.NetworkEvent;
@@ -104,7 +105,9 @@ public class BuxinMod {
 		BuxinModEntities.REGISTRY.register(bus);
 		eventBus.addListener(this::registerCommands);
 		registerCommonConfigs();
-		ModLoadingContext.get().registerExtensionPoint(ConfigScreenHandler.ConfigScreenFactory.class, () -> new ConfigScreenHandler.ConfigScreenFactory((minecraft, parent) -> new CommonConfigScreen(parent)));
+		if (FMLEnvironment.dist == Dist.CLIENT) {
+			ClientOnly.registerConfigScreen();
+		}
 		addWeaponType(bus);
 		BuxinModMobEffects.REGISTRY.register(bus);
 		BuxinModPotions.REGISTRY.register(bus);
@@ -114,6 +117,14 @@ public class BuxinMod {
 		BuxinModParticleTypes.REGISTRY.register(bus);
 		GeckoLib.initialize();
 	}
+	// Keep Screen out of the common entry point's method signatures on dedicated servers.
+	private static final class ClientOnly {
+		static void registerConfigScreen() {
+			ModLoadingContext.get().registerExtensionPoint(ConfigScreenHandler.ConfigScreenFactory.class,
+					() -> new ConfigScreenHandler.ConfigScreenFactory((minecraft, parent) -> new CommonConfigScreen(parent)));
+		}
+	}
+
 	private void registerCommands(RegisterCommandsEvent event) {
 		VFXCommand.register(event.getDispatcher());
 	}

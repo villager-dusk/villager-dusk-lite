@@ -52,8 +52,10 @@ import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.Vec2;
 import net.minecraft.world.phys.Vec3;
+import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.util.FakePlayerFactory;
 import net.minecraftforge.fml.ModList;
+import net.minecraftforge.fml.loading.FMLEnvironment;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.server.ServerLifecycleHooks;
 import yesman.epicfight.api.animation.Joint;
@@ -271,7 +273,7 @@ public class Method_114514 {
         }
     }
 
-    public static Minecraft mc = Minecraft.getInstance();
+    public static Minecraft mc = FMLEnvironment.dist == Dist.CLIENT ? Minecraft.getInstance() : null;
 
     public static void add_entity(Entity entity, Level level,double x,double y,double z){
         if (level instanceof ServerLevel _level) {

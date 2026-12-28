@@ -118,10 +118,16 @@ public class NullEntity extends Monster {
         nullShovelEntity  = spawnTool(serverLevel, BuxinModEntities.NULL_SHOVEL.get(), NullShovelEntity.class);
         nullHoeEntity     = spawnTool(serverLevel, BuxinModEntities.NULL_HOE.get(), NullHoeEntity.class);
 
+        nullSwordUUID = nullSwordEntity.getUUID();
+        nullAxeUUID = nullAxeEntity.getUUID();
+        nullPickaxeUUID = nullPickaxeEntity.getUUID();
+        nullShovelUUID = nullShovelEntity.getUUID();
+        nullHoeUUID = nullHoeEntity.getUUID();
+
         Method_114514.herobrine_born(this);
     }
 
-    private <T extends NullWeaponEntity> T spawnTool(ServerLevel level, EntityType<T> type, Class<T> clazz) {
+    private <T extends Monster & NullWeaponEntity> T spawnTool(ServerLevel level, EntityType<T> type, Class<T> clazz) {
         T tool = type.create(level);
         tool.moveTo(
             getX() + Mth.nextDouble(random, 1, 10),
@@ -152,7 +158,7 @@ public class NullEntity extends Monster {
     }
 
     @SuppressWarnings("unchecked")
-    private <T extends NullWeaponEntity> T tryRestoreTool(T field, UUID uuid, Class<T> clazz) {
+    private <T extends Monster & NullWeaponEntity> T tryRestoreTool(T field, UUID uuid, Class<T> clazz) {
         if (field != null || uuid == null) return field;
         Entity entity = ((ServerLevel) level()).getEntity(uuid);
         return clazz.isInstance(entity) ? (T) entity : null;
@@ -182,7 +188,7 @@ public class NullEntity extends Monster {
         }
     }
 
-    private void teleportTool(NullWeaponEntity tool, RandomSource rs) {
+    private void teleportTool(Monster tool, RandomSource rs) {
         if (tool != null) {
             tool.moveTo(
                 getX() + Mth.nextInt(rs, -4, 4),

@@ -309,7 +309,7 @@ public class BuxinModEntities {
 			.setTrackingRange(128).setUpdateInterval(3).fireImmune().sized(0.5f, 1.8f));
 
 
-	public static final RegistryObject<EntityType<BuxinBlockProjectileEntity>> BLOCK_PROJECTILE = register("block_projectile", EntityType.Builder.<BuxinBlockProjectileEntity>of(BuxinBlockProjectileEntity::new, MobCategory.MONSTER).sized(0.9F, 0.9F).clientTrackingRange(64).updateInterval(2).fireImmune());
+	public static final RegistryObject<EntityType<BuxinBlockProjectileEntity>> BLOCK_PROJECTILE = register("block_projectile", EntityType.Builder.<BuxinBlockProjectileEntity>of(BuxinBlockProjectileEntity::new, MobCategory.MISC).sized(0.9F, 0.9F).clientTrackingRange(64).updateInterval(2).fireImmune());
 
 	public static final RegistryObject<EntityType<GregHbEntity>> GREG_HB = register("greg_hb",
 			EntityType.Builder.<GregHbEntity>of(GregHbEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(164).setUpdateInterval(3)

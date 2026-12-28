@@ -17,10 +17,22 @@ GitHub source archives are for development. A matching version label alone canno
 
 ## Work on the public source
 
-1. Clone [this repository](https://github.com/villager-dusk/villager-dusk-lite) and enter its root. Set `JAVA_HOME` to a JDK 17 installation. Check `java -version` and `gradle --version`.
-2. Use a standalone Gradle 7.5 installation. This checkout lacks the wrapper launchers and the [wrapper settings](gradle/wrapper/gradle-wrapper.properties) reference a local ZIP.
-3. Follow [build.gradle](build.gradle) for dependency resolution. It selects Forge **47.4.10**, while [gradle.properties](gradle.properties) lists **47.4.16**. Active CurseMaven dependencies include Epic Fight (6145747), GeckoLib (7553267) and Indestructible (6451998). Ignore the commented 1.19.2 examples.
-4. Run `gradle build --stacktrace`. After success inspect `build/libs/`. Use `gradle runClient` for a development session. Record the actual Java, Gradle and Forge versions. A clean build and release parity remain unverified.
+Clone [this repository](https://github.com/villager-dusk/villager-dusk-lite), enter its root and set `JAVA_HOME` to a JDK 17 installation. Run the wrapper from that directory. It selects Gradle 7.5 and checks the downloaded distribution against [the pinned SHA-256](gradle/wrapper/gradle-wrapper.properties). No system Gradle installation is required.
+
+| Task | Windows PowerShell | Linux or macOS |
+| --- | --- | --- |
+| Check the Gradle and Java versions | `.\gradlew.bat --version` | `./gradlew --version` |
+| Check compilation | `.\gradlew.bat compileJava --stacktrace` | `./gradlew compileJava --stacktrace` |
+| Launch a development client | `.\gradlew.bat runClient` | `./gradlew runClient` |
+| Build locally | `.\gradlew.bat build` | `./gradlew build` |
+
+The first build needs network access for Gradle, plugins and mod dependencies. An offline cache may contain the wrapper but lack Forge libraries. If resolution fails, include the first unresolved dependency and repository in your report.
+
+[build.gradle](build.gradle) reads the Minecraft and Forge versions from [gradle.properties](gradle.properties), currently **1.20.1 / 47.4.10**. The active CurseMaven dependencies are Epic Fight 20.9.7 (6145747), GeckoLib 4.8.3 (7553267) and Indestructible 20.9.7 (6451998). Ignore the commented 1.19.2 examples.
+
+For a clean rebuild, run `.\gradlew.bat clean build` on Windows or `./gradlew clean build` on Linux or macOS. ForgeGradle prepares the Minecraft dependency before tasks start. A combined clean and compile keeps that dependency in `build/fg_cache/`. Run `clean` separately to clear the cache too.
+
+The main output for this revision is `build/libs/buxin-3.3.8.jar`. Use a separate profile for testing and record the Java, Gradle and Forge versions. Keep the `-slim` variant out of the same profile to avoid loading the mod twice.
 
 ## Report or propose a change
 
