@@ -1,5 +1,5 @@
 {
-    "type": "hb_sickle",
+    "type": "buxin:hb_sickle",
     "attributes": {
         "two_hand": {
             "armor_negation": 10,

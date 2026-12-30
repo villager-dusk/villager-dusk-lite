@@ -1,5 +1,5 @@
 {
-    "type": "entity_303_sword",
+    "type": "buxin:entity_303_sword",
     "attributes": {
         "common": {
             "armor_negation": 0.01,

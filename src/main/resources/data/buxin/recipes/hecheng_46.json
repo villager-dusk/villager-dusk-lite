@@ -1,5 +1,8 @@
 {
   "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {"type": "forge:item_exists", "item": "buxin:ice_and_fire_sword"}
+  ],
   "pattern": [
     " 1 ",
     "345",

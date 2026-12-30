@@ -1,5 +1,5 @@
 {
-    "type": "single_spark_can_start_prairie_fire",
+    "type": "buxin:single_spark_can_start_prairie_fire",
     "attributes": {
         "common": {
             "armor_negation": 0.01,

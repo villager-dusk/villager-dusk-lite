@@ -2,6 +2,14 @@
 
 GitHub snapshots identify source revisions. For an installable JAR, use the [CurseForge file list](https://www.curseforge.com/minecraft/mc-mods/villager-dusk-lite/files/all). Match both the game version and the loader.
 
+## 2026-12-30 · Epic Fight presets and recipe loading
+
+- Added explicit `buxin:` or `epicfight:` namespaces to 71 weapon definitions. Epic Fight 20.9.7 had looked for those presets under `minecraft:`. The existing attributes and colliders are unchanged.
+- Added Forge item checks to five recipes for team items, flags and the Ice and Fire Sword. Forge now skips them when their ingredients or outputs are missing. This does not add the missing items.
+- An isolated Forge 47.4.10 GameTest server loaded all 71 expected presets. Recipe parsing errors fell from five to zero, and the same 108 mod recipe IDs loaded before and after the change. Client combat and multiplayer were not tested.
+
+**Still unresolved.** 27 weapons use the bare type `sword`. Both `buxin:sword` and `epicfight:sword` exist and define different attacks. Seven other capability files refer to missing items, and six mob patches refer to missing entities.
+
 ## 2026-12-28 · Build and server fixes on main
 
 - Restored the Windows and Unix Gradle launchers and pinned the Gradle 7.5 distribution checksum. Forge runs and archives now use the existing `buxin` ID and version 3.3.8.

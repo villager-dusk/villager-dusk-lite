@@ -1,5 +1,5 @@
 {
-    "type": "snakeblade",
+    "type": "buxin:snakeblade",
     "attributes": {
         "common": {
             "armor_negation": 0.01,

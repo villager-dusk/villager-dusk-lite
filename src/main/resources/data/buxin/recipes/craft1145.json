@@ -1,5 +1,8 @@
 {
   "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {"type": "forge:item_exists", "item": "buxin:join_player_team_item"}
+  ],
   "pattern": [
     "DDD",
     "D D",

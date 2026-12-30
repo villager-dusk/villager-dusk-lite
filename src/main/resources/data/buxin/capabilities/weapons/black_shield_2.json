@@ -1,5 +1,5 @@
 {
-    "type": "shield",
+    "type": "epicfight:shield",
     "attributes": {
         "common": {
             "armor_negation": 0.01,
