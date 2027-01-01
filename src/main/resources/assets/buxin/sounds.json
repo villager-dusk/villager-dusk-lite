@@ -9,7 +9,7 @@
     ]
   },
   "test": {
-    "subtitle": "subtitles.test",
+    "subtitle": "subtitles.buxin.heavy_attack",
     "sounds": [
       {
         "name": "buxin:test",
@@ -18,7 +18,7 @@
     ]
   },
   "danger": {
-    "subtitle": "subtitles.danger",
+    "subtitle": "subtitles.buxin.danger",
     "sounds": [
       {
         "name": "buxin:danger",
